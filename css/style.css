@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+@import "tailwindcss";
+
+@theme{
+    --color-blue: #001A27;
+    --color-gray: #D9D9D9;
+
+    --font-inter: 'Inter', sans-serif;
+}
+
+@layer base {
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    html{
+        @apply font-inter;
+    }
+}
+
+@media(max-width: 1023px){
+    .nav-link {
+        &.active {
+            .border-svg {
+                background-color: #D9D9D9;
+                height: 55px;
+                width: 55px;
+                border-radius: 30px;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+            }
+            path{
+                stroke: #001A27;
+            }
+        }
+    }
+}
